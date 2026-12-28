@@ -20,4 +20,4 @@ HTML + CSS + JavaScript sin dependencias ni build. Todos los datos de los WODs e
 
 ---
 
-Herramienta diseñada por [DigitalWorkApps](https://digitalworkapps.netlify.app)
+Herramienta diseñada por [DigitalWorkApps](https://digitalworkapps.vercel.app)
